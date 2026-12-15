@@ -1,0 +1,33 @@
+{
+  "name": "botslave-recon",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI for target WAF reconnaissance (Cloudflare, DataDome, Akamai, PerimeterX), SSR vs CSR inspection, and batch IP/proxy DNSBL reputation checks.",
+  "type": "module",
+  "bin": {
+    "botslave-recon": "./bin/botslave-recon.mjs"
+  },
+  "keywords": [
+    "web-scraping",
+    "waf",
+    "anti-bot",
+    "cloudflare",
+    "datadome",
+    "akamai",
+    "perimeterx",
+    "proxy-checker",
+    "dnsbl",
+    "curl-cffi",
+    "playwright",
+    "osint"
+  ],
+  "homepage": "https://botslave.com/tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Botslave111/botslave-recon.git"
+  },
+  "author": "Botslave Engineering",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
